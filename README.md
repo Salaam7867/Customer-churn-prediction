@@ -112,7 +112,6 @@ Top churn indicators typically include:
 - Tenure  
 - Monthly charges  
 - Internet service  
-
 ---
 
 ## 🛠 Tech Stack
