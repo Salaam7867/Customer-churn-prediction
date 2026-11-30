@@ -25,8 +25,7 @@ def preprocess_input(df):
     df = df.reindex(columns=features, fill_value=0)
 
     return df
-
-
+    
 st.title("Customer Churn Prediction (XGBoost)")
 
 tenure = st.slider("Tenure (months)", 0, 72, 12)
@@ -42,7 +41,6 @@ if st.button("Predict Churn"):
         "TotalCharges": total,
         "Contract": contract
     }
-
     df = pd.DataFrame([data])
     X = preprocess_input(df)
 
